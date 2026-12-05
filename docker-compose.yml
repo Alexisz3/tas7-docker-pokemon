@@ -1,0 +1,9 @@
+services:
+  pokemon-cards:
+    build:
+      context: .
+      args:
+        VITE_POKEAPI_BASE_URL: ${VITE_POKEAPI_BASE_URL}
+    ports:
+      - "8081:80"
+    restart: unless-stopped
